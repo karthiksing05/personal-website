@@ -222,6 +222,8 @@
   var current = 0;
 
   function show(i, fromUser) {
+    // which side the new card slides in from (effects.css); 0 on first load is a plain fade
+    track.style.setProperty("--from", fromUser ? Math.sign(i - current) : 0);
     current = (i + cards.length) % cards.length;
     cards.forEach(function (c, k) { c.classList.toggle("is-active", k === current); });
     dots.forEach(function (d, k) {

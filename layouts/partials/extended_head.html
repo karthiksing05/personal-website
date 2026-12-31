@@ -4,5 +4,19 @@
     var saved = null;
     try { saved = localStorage.getItem("theme"); } catch (e) {}
     if (saved) document.documentElement.setAttribute("data-theme", saved);
+
+    // animations: the header button's saved choice wins, then the visitor's system setting
+    var motion = null;
+    try { motion = localStorage.getItem("motion"); } catch (e) {}
+    if (!motion && window.matchMedia("(prefers-reduced-motion: reduce)").matches) motion = "off";
+    if (motion) document.documentElement.setAttribute("data-motion", motion);
+
+    // the entrance plays once per visit; this keeps the page covered until effects.js draws it
+    try {
+      if (motion !== "off" && !sessionStorage.getItem("entered")) document.documentElement.setAttribute("data-intro", "");
+    } catch (e) {}
   })();
 </script>
+<!-- Special effects: remove these two tags to turn them all off -->
+<link rel="stylesheet" href="{{ "effects.css" | absURL }}?v={{ readFile "static/effects.css" | md5 | truncate 8 "" }}">
+<script defer blocking="render" src="{{ "effects.js" | absURL }}?v={{ readFile "static/effects.js" | md5 | truncate 8 "" }}"></script>

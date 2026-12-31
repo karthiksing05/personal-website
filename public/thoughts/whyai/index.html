@@ -107,12 +107,67 @@
     var saved = null;
     try { saved = localStorage.getItem("theme"); } catch (e) {}
     if (saved) document.documentElement.setAttribute("data-theme", saved);
+
+    
+    var motion = null;
+    try { motion = localStorage.getItem("motion"); } catch (e) {}
+    if (!motion && window.matchMedia("(prefers-reduced-motion: reduce)").matches) motion = "off";
+    if (motion) document.documentElement.setAttribute("data-motion", motion);
+
+    
+    try {
+      if (motion !== "off" && !sessionStorage.getItem("entered")) document.documentElement.setAttribute("data-intro", "");
+    } catch (e) {}
   })();
 </script>
+
+<link rel="stylesheet" href="/effects.css?v=2a84469b">
+<script defer blocking="render" src="/effects.js?v=9df01e3e"></script>
 
 
 </head>
 <body>
+<button class="orb" type="button" hidden>
+  <svg class="orb__sun" viewBox="0 0 32 32" aria-hidden="true">
+    <path class="orb__rays orb__rays--a" d="M15 3h2v1h-2zM15 4h2v1h-2zM15 5h2v1h-2zM6 6h2v1h-2zM24 6h2v1h-2zM7 7h2v1h-2zM23 7h2v1h-2zM3 15h3v1h-3zM26 15h3v1h-3zM3 16h3v1h-3zM26 16h3v1h-3zM7 24h2v1h-2zM23 24h2v1h-2zM6 25h2v1h-2zM24 25h2v1h-2zM15 26h2v1h-2zM15 27h2v1h-2zM15 28h2v1h-2z"/>
+    <path class="orb__rays orb__rays--b" d="M15 1h2v1h-2zM15 2h2v1h-2zM15 3h2v1h-2zM15 4h2v1h-2zM5 5h2v1h-2zM25 5h2v1h-2zM6 6h2v1h-2zM24 6h2v1h-2zM1 15h4v1h-4zM27 15h4v1h-4zM1 16h4v1h-4zM27 16h4v1h-4zM6 25h2v1h-2zM24 25h2v1h-2zM5 26h2v1h-2zM25 26h2v1h-2zM15 27h2v1h-2zM15 28h2v1h-2zM15 29h2v1h-2zM15 30h2v1h-2z"/>
+    <path fill="#eec35e" d="M15 7h2v1h-2zM12 8h8v1h-8zM10 9h11v1h-11zM9 10h2v1h-2zM16 10h6v1h-6zM9 11h1v1h-1zM16 11h6v1h-6zM8 12h2v1h-2zM17 12h5v1h-5zM8 13h2v1h-2zM17 13h5v1h-5zM8 14h2v1h-2zM17 14h5v1h-5zM7 15h3v1h-3zM16 15h6v1h-6zM7 16h5v1h-5zM15 16h7v1h-7zM8 17h13v1h-13zM8 18h13v1h-13zM8 19h12v1h-12zM9 20h10v1h-10zM10 21h7v1h-7z"/>
+    <path fill="#fae3a0" d="M11 10h5v1h-5zM10 11h6v1h-6zM10 12h7v1h-7zM10 13h7v1h-7zM10 14h7v1h-7zM10 15h6v1h-6zM12 16h3v1h-3z"/>
+    <path fill="#dc9f45" d="M21 9h1v1h-1zM22 10h1v1h-1zM22 11h1v1h-1zM22 12h2v1h-2zM22 13h2v1h-2zM22 14h2v1h-2zM22 15h3v1h-3zM22 16h3v1h-3zM21 17h3v1h-3zM21 18h3v1h-3zM20 19h4v1h-4zM19 20h4v1h-4zM9 21h1v1h-1zM17 21h6v1h-6zM10 22h12v1h-12zM12 23h8v1h-8zM15 24h2v1h-2z"/>
+  </svg>
+  <svg class="orb__moon" viewBox="0 0 32 32" aria-hidden="true">
+    <path class="orb__earthshine" d="M14 5h6v1h-6zM13 6h9v1h-9zM13 7h10v1h-10zM12 8h12v1h-12zM12 9h13v1h-13zM12 10h14v1h-14zM11 11h15v1h-15zM11 12h16v1h-16zM12 13h15v1h-15zM12 14h15v1h-15zM12 15h15v1h-15zM13 16h14v1h-14zM13 17h14v1h-14zM14 18h13v1h-13zM15 19h12v1h-12zM17 20h8v1h-8zM20 21h2v1h-2z"/>
+    <path fill="#f3efe6" d="M13 5h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM9 7h3v1h-3zM8 8h3v1h-3zM7 9h3v1h-3zM11 9h1v1h-1zM6 10h5v1h-5zM6 11h2v1h-2zM9 11h1v1h-1zM5 12h2v1h-2zM10 12h1v1h-1zM5 13h3v1h-3zM9 13h1v1h-1zM11 13h1v1h-1zM5 14h6v1h-6zM5 15h7v1h-7zM5 16h4v1h-4zM10 16h1v1h-1zM12 16h1v1h-1zM5 17h3v1h-3zM11 17h1v1h-1zM5 18h2v1h-2zM12 18h1v1h-1zM5 19h3v1h-3zM11 19h3v1h-3zM6 20h3v1h-3zM10 20h5v1h-5zM16 20h1v1h-1zM6 21h10v1h-10zM17 21h1v1h-1zM19 21h1v1h-1zM23 21h1v1h-1zM25 21h1v1h-1zM7 22h6v1h-6zM16 22h3v1h-3zM20 22h1v1h-1zM22 22h1v1h-1zM24 22h1v1h-1zM8 23h5v1h-5zM16 23h3v1h-3zM20 23h4v1h-4zM9 24h4v1h-4zM16 24h2v1h-2zM21 24h2v1h-2zM10 25h9v1h-9zM20 25h2v1h-2zM12 26h8v1h-8z"/>
+    <path fill="#cfc3d8" d="M12 5h1v1h-1zM11 6h1v1h-1zM12 7h1v1h-1zM11 8h1v1h-1zM10 9h1v1h-1zM11 10h1v1h-1zM10 11h1v1h-1zM10 13h1v1h-1zM11 14h1v1h-1zM11 16h1v1h-1zM12 17h1v1h-1zM13 18h1v1h-1zM14 19h1v1h-1zM15 20h1v1h-1zM25 20h1v1h-1zM16 21h1v1h-1zM18 21h1v1h-1zM22 21h1v1h-1zM24 21h1v1h-1zM19 22h1v1h-1zM21 22h1v1h-1zM23 22h1v1h-1z"/>
+    <path fill="#c3b3cf" d="M8 11h1v1h-1zM7 12h3v1h-3zM8 13h1v1h-1zM9 16h1v1h-1zM8 17h3v1h-3zM7 18h5v1h-5zM8 19h3v1h-3zM9 20h1v1h-1zM13 22h3v1h-3zM13 23h3v1h-3zM19 23h1v1h-1zM13 24h3v1h-3zM18 24h3v1h-3zM19 25h1v1h-1z"/>
+  </svg>
+</button>
+<script>
+  (function () {
+    var root = document.documentElement;
+    var button = document.currentScript.previousElementSibling;
+    function label() {
+      var text = root.getAttribute("data-theme") === "dark" ? "Switch to light mode" : "Switch to dark mode";
+      button.setAttribute("aria-label", text);
+      button.title = text;
+    }
+    button.addEventListener("click", function () {
+      var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      function change() {
+        root.setAttribute("data-theme", next);
+        try { localStorage.setItem("theme", next); } catch (e) {}
+        label();
+      }
+      if (window.themeWipe) window.themeWipe(button, change);
+      else change();
+    });
+    label();
+    button.hidden = false;
+  })();
+</script>
+
+
+<canvas class="world" aria-hidden="true"></canvas>
 
 
 <div class="container center">
@@ -168,34 +223,16 @@
 
     
     
-    <button class="theme-toggle" type="button" hidden>
+    
+    <button class="theme-toggle motion-toggle" type="button" hidden>
       
-      <svg class="theme-toggle__sun" viewBox="0 0 11 11" aria-hidden="true">
-        <path d="M5 0h1v1h-1zM1 1h1v1h-1zM5 1h1v1h-1zM9 1h1v1h-1zM2 2h1v1h-1zM8 2h1v1h-1zM4 3h3v1h-3zM3 4h5v1h-5zM0 5h2v1h-2zM3 5h5v1h-5zM9 5h2v1h-2zM3 6h5v1h-5zM4 7h3v1h-3zM2 8h1v1h-1zM8 8h1v1h-1zM1 9h1v1h-1zM5 9h1v1h-1zM9 9h1v1h-1zM5 10h1v1h-1z"/>
+      <svg class="motion-toggle__wind" viewBox="0 0 11 11" aria-hidden="true">
+        <path d="M5 0h2v1h-2zM7 1h1v2h-1zM0 3h7v1h-7zM9 2h1v1h-1zM10 3h1v2h-1zM1 5h9v1h-9zM0 7h6v1h-6zM6 8h1v1h-1zM4 9h2v1h-2z"/>
       </svg>
-      <svg class="theme-toggle__moon" viewBox="0 0 11 11" aria-hidden="true">
-        <path d="M4 0h1v1h-1zM2 1h2v1h-2zM1 2h3v1h-3zM1 3h3v1h-3zM0 4h4v1h-4zM0 5h4v1h-4zM0 6h5v1h-5zM10 6h1v1h-1zM1 7h9v1h-9zM1 8h9v1h-9zM2 9h7v1h-7zM4 10h3v1h-3z"/>
+      <svg class="motion-toggle__still" viewBox="0 0 11 11" aria-hidden="true">
+        <path d="M0 3h7v1h-7zM1 5h10v1h-10zM0 7h6v1h-6z"/>
       </svg>
     </button>
-    <script>
-      (function () {
-        var root = document.documentElement;
-        var button = document.currentScript.previousElementSibling;
-        function label() {
-          var text = root.getAttribute("data-theme") === "dark" ? "Switch to light mode" : "Switch to dark mode";
-          button.setAttribute("aria-label", text);
-          button.title = text;
-        }
-        button.addEventListener("click", function () {
-          var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
-          root.setAttribute("data-theme", next);
-          try { localStorage.setItem("theme", next); } catch (e) {}
-          label();
-        });
-        label();
-        button.hidden = false;
-      })();
-    </script>
   </div>
   
     <nav class="navigation-menu">
@@ -241,7 +278,7 @@
 
   <div class="content">
     
-<article class="post">
+<article class="post" data-flight>
   <h1 class="post-title">
     <a href="/thoughts/whyai/">why AI?</a>
   </h1>
@@ -316,6 +353,7 @@
 
   
 </div>
+
 
 </body>
 </html>

@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+  
+    <title>my robotics intelligence thesis (refined) :: Karthik&#39;s World</title>
+  
+  <meta http-equiv="content-type" content="text/html; charset=utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="i could not be more excited for 2027" />
+<meta name="keywords" content="" />
+
+  <meta name="robots" content="noodp" />
+
+<link rel="canonical" href="//localhost:1313/thoughts/robotintelligence/" />
+
+
+
+
+
+  
+  <link rel="stylesheet" href="//localhost:1313/css/buttons.min.86f6b4c106b6c6eb690ae5203d36b442c1f66f718ff4e8164fa86cf6c61ad641.css">
+
+  
+  <link rel="stylesheet" href="//localhost:1313/css/code.min.d529ea4b2fb8d34328d7d31afc5466d5f7bc2f0bc9abdd98b69385335d7baee4.css">
+
+  
+  <link rel="stylesheet" href="//localhost:1313/css/fonts.min.5bb7ed13e1d00d8ff39ea84af26737007eb5051b157b86fc24487c94f3dc8bbe.css">
+
+  
+  <link rel="stylesheet" href="//localhost:1313/css/footer.min.eb8dfc2c6a7eafa36cd3ba92d63e69e849e2200e0002a228d137f236b09ecd75.css">
+
+  
+  <link rel="stylesheet" href="//localhost:1313/css/gist.min.a751e8b0abe1ba8bc53ced52a38b19d8950fe78ca29454ea8c2595cf26aad5c0.css">
+
+  
+  <link rel="stylesheet" href="//localhost:1313/css/header.min.75c7eb0e2872d95ff48109c6647d0223a38db52e2561dd87966eb5fc7c6bdac6.css">
+
+  
+  <link rel="stylesheet" href="//localhost:1313/css/main.min.36833afd348409fc6c3d09d0897c5833d9d5bf1ff31f5e60ea3ee42ce2b1268c.css">
+
+  
+  <link rel="stylesheet" href="//localhost:1313/css/menu.min.3c17467ebeb3d38663dce68f71f519901124fa5cbb4519b2fb0667a21e9aca39.css">
+
+  
+  <link rel="stylesheet" href="//localhost:1313/css/pagination.min.bbb986dbce00a5ce5aca0504b7925fc1c581992a4bf57f163e5d69cc1db7d836.css">
+
+  
+  <link rel="stylesheet" href="//localhost:1313/css/post.min.e6dddd258e64c83e05cec0cd49c05216742d42fc8ecbfbe6b67083412b609bd3.css">
+
+  
+  <link rel="stylesheet" href="//localhost:1313/css/syntax.min.a0773cce9310cb6d8ed23e50f005448facf29a53001b57e038828daa466b25c0.css">
+
+  
+  <link rel="stylesheet" href="//localhost:1313/css/terminal.min.b4c9a8177425847ea7a60774d22b1029badd7ff02dc331fc13075877d36f6507.css">
+
+  
+  <link rel="stylesheet" href="//localhost:1313/css/terms.min.b81791663c3790e738e571cdbf802312390d30e4b1d8dc9d814a5b5454d0ac11.css">
+
+
+
+  <link rel="stylesheet" href="//localhost:1313/terminal.css?v=43188c3e">
+
+
+
+
+<link rel="shortcut icon" href="//localhost:1313/favicon.png">
+<link rel="apple-touch-icon" href="//localhost:1313/apple-touch-icon.png">
+
+
+<meta name="twitter:card" content="summary" />
+
+  
+    <meta name="twitter:site" content="" />
+  
+    <meta name="twitter:creator" content="Karthik Singaravadivelan" />
+
+
+
+<meta property="og:locale" content="en" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="my robotics intelligence thesis (refined)">
+<meta property="og:description" content="i could not be more excited for 2027" />
+<meta property="og:url" content="//localhost:1313/thoughts/robotintelligence/" />
+<meta property="og:site_name" content="Karthik&#39;s World" />
+
+  
+  
+  <meta property="og:image" content="//localhost:1313/">
+
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+
+
+  <meta property="article:published_time" content="2026-12-31 00:00:00 &#43;0000 UTC" />
+
+
+
+
+
+
+
+
+
+
+<script>
+  (function () {
+    var saved = null;
+    try { saved = localStorage.getItem("theme"); } catch (e) {}
+    if (saved) document.documentElement.setAttribute("data-theme", saved);
+
+    
+    var motion = null;
+    try { motion = localStorage.getItem("motion"); } catch (e) {}
+    if (!motion && window.matchMedia("(prefers-reduced-motion: reduce)").matches) motion = "off";
+    if (motion) document.documentElement.setAttribute("data-motion", motion);
+
+    
+    try {
+      if (motion !== "off" && !sessionStorage.getItem("entered")) document.documentElement.setAttribute("data-intro", "");
+    } catch (e) {}
+  })();
+</script>
+
+<link rel="stylesheet" href="//localhost:1313/effects.css?v=2a84469b">
+<script defer blocking="render" src="//localhost:1313/effects.js?v=9df01e3e"></script>
+
+
+</head>
+<body>
+<button class="orb" type="button" hidden>
+  <svg class="orb__sun" viewBox="0 0 32 32" aria-hidden="true">
+    <path class="orb__rays orb__rays--a" d="M15 3h2v1h-2zM15 4h2v1h-2zM15 5h2v1h-2zM6 6h2v1h-2zM24 6h2v1h-2zM7 7h2v1h-2zM23 7h2v1h-2zM3 15h3v1h-3zM26 15h3v1h-3zM3 16h3v1h-3zM26 16h3v1h-3zM7 24h2v1h-2zM23 24h2v1h-2zM6 25h2v1h-2zM24 25h2v1h-2zM15 26h2v1h-2zM15 27h2v1h-2zM15 28h2v1h-2z"/>
+    <path class="orb__rays orb__rays--b" d="M15 1h2v1h-2zM15 2h2v1h-2zM15 3h2v1h-2zM15 4h2v1h-2zM5 5h2v1h-2zM25 5h2v1h-2zM6 6h2v1h-2zM24 6h2v1h-2zM1 15h4v1h-4zM27 15h4v1h-4zM1 16h4v1h-4zM27 16h4v1h-4zM6 25h2v1h-2zM24 25h2v1h-2zM5 26h2v1h-2zM25 26h2v1h-2zM15 27h2v1h-2zM15 28h2v1h-2zM15 29h2v1h-2zM15 30h2v1h-2z"/>
+    <path fill="#eec35e" d="M15 7h2v1h-2zM12 8h8v1h-8zM10 9h11v1h-11zM9 10h2v1h-2zM16 10h6v1h-6zM9 11h1v1h-1zM16 11h6v1h-6zM8 12h2v1h-2zM17 12h5v1h-5zM8 13h2v1h-2zM17 13h5v1h-5zM8 14h2v1h-2zM17 14h5v1h-5zM7 15h3v1h-3zM16 15h6v1h-6zM7 16h5v1h-5zM15 16h7v1h-7zM8 17h13v1h-13zM8 18h13v1h-13zM8 19h12v1h-12zM9 20h10v1h-10zM10 21h7v1h-7z"/>
+    <path fill="#fae3a0" d="M11 10h5v1h-5zM10 11h6v1h-6zM10 12h7v1h-7zM10 13h7v1h-7zM10 14h7v1h-7zM10 15h6v1h-6zM12 16h3v1h-3z"/>
+    <path fill="#dc9f45" d="M21 9h1v1h-1zM22 10h1v1h-1zM22 11h1v1h-1zM22 12h2v1h-2zM22 13h2v1h-2zM22 14h2v1h-2zM22 15h3v1h-3zM22 16h3v1h-3zM21 17h3v1h-3zM21 18h3v1h-3zM20 19h4v1h-4zM19 20h4v1h-4zM9 21h1v1h-1zM17 21h6v1h-6zM10 22h12v1h-12zM12 23h8v1h-8zM15 24h2v1h-2z"/>
+  </svg>
+  <svg class="orb__moon" viewBox="0 0 32 32" aria-hidden="true">
+    <path class="orb__earthshine" d="M14 5h6v1h-6zM13 6h9v1h-9zM13 7h10v1h-10zM12 8h12v1h-12zM12 9h13v1h-13zM12 10h14v1h-14zM11 11h15v1h-15zM11 12h16v1h-16zM12 13h15v1h-15zM12 14h15v1h-15zM12 15h15v1h-15zM13 16h14v1h-14zM13 17h14v1h-14zM14 18h13v1h-13zM15 19h12v1h-12zM17 20h8v1h-8zM20 21h2v1h-2z"/>
+    <path fill="#f3efe6" d="M13 5h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM9 7h3v1h-3zM8 8h3v1h-3zM7 9h3v1h-3zM11 9h1v1h-1zM6 10h5v1h-5zM6 11h2v1h-2zM9 11h1v1h-1zM5 12h2v1h-2zM10 12h1v1h-1zM5 13h3v1h-3zM9 13h1v1h-1zM11 13h1v1h-1zM5 14h6v1h-6zM5 15h7v1h-7zM5 16h4v1h-4zM10 16h1v1h-1zM12 16h1v1h-1zM5 17h3v1h-3zM11 17h1v1h-1zM5 18h2v1h-2zM12 18h1v1h-1zM5 19h3v1h-3zM11 19h3v1h-3zM6 20h3v1h-3zM10 20h5v1h-5zM16 20h1v1h-1zM6 21h10v1h-10zM17 21h1v1h-1zM19 21h1v1h-1zM23 21h1v1h-1zM25 21h1v1h-1zM7 22h6v1h-6zM16 22h3v1h-3zM20 22h1v1h-1zM22 22h1v1h-1zM24 22h1v1h-1zM8 23h5v1h-5zM16 23h3v1h-3zM20 23h4v1h-4zM9 24h4v1h-4zM16 24h2v1h-2zM21 24h2v1h-2zM10 25h9v1h-9zM20 25h2v1h-2zM12 26h8v1h-8z"/>
+    <path fill="#cfc3d8" d="M12 5h1v1h-1zM11 6h1v1h-1zM12 7h1v1h-1zM11 8h1v1h-1zM10 9h1v1h-1zM11 10h1v1h-1zM10 11h1v1h-1zM10 13h1v1h-1zM11 14h1v1h-1zM11 16h1v1h-1zM12 17h1v1h-1zM13 18h1v1h-1zM14 19h1v1h-1zM15 20h1v1h-1zM25 20h1v1h-1zM16 21h1v1h-1zM18 21h1v1h-1zM22 21h1v1h-1zM24 21h1v1h-1zM19 22h1v1h-1zM21 22h1v1h-1zM23 22h1v1h-1z"/>
+    <path fill="#c3b3cf" d="M8 11h1v1h-1zM7 12h3v1h-3zM8 13h1v1h-1zM9 16h1v1h-1zM8 17h3v1h-3zM7 18h5v1h-5zM8 19h3v1h-3zM9 20h1v1h-1zM13 22h3v1h-3zM13 23h3v1h-3zM19 23h1v1h-1zM13 24h3v1h-3zM18 24h3v1h-3zM19 25h1v1h-1z"/>
+  </svg>
+</button>
+<script>
+  (function () {
+    var root = document.documentElement;
+    var button = document.currentScript.previousElementSibling;
+    function label() {
+      var text = root.getAttribute("data-theme") === "dark" ? "Switch to light mode" : "Switch to dark mode";
+      button.setAttribute("aria-label", text);
+      button.title = text;
+    }
+    button.addEventListener("click", function () {
+      var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      function change() {
+        root.setAttribute("data-theme", next);
+        try { localStorage.setItem("theme", next); } catch (e) {}
+        label();
+      }
+      if (window.themeWipe) window.themeWipe(button, change);
+      else change();
+    });
+    label();
+    button.hidden = false;
+  })();
+</script>
+
+
+<canvas class="world" aria-hidden="true"></canvas>
+
+
+<div class="container center">
+
+  <header class="header">
+  <div class="header__inner">
+    <div class="header__logo">
+      <a href="/">
+  <div class="logo">
+    Karthik&#39;s World
+  </div>
+</a>
+
+    </div>
+    
+      <ul class="menu menu--mobile">
+  <li class="menu__trigger">Menu&nbsp;▾</li>
+  <li>
+    <ul class="menu__dropdown">
+      
+        
+          <li><a href="/thoughts">thoughts</a></li>
+        
+      
+        
+          <li><a href="/interests">interests</a></li>
+        
+      
+        
+          <li><a href="/research">research</a></li>
+        
+      
+        
+          <li><a href="/education">education</a></li>
+        
+      
+        
+          <li><a href="/ventures">ventures</a></li>
+        
+      
+        
+          <li><a href="/quotebook">quotebook</a></li>
+        
+      
+        
+          <li><a href="/contactme">contact me</a></li>
+        
+      
+      
+    </ul>
+  </li>
+</ul>
+
+    
+    
+    
+    <button class="theme-toggle motion-toggle" type="button" hidden>
+      
+      <svg class="motion-toggle__wind" viewBox="0 0 11 11" aria-hidden="true">
+        <path d="M5 0h2v1h-2zM7 1h1v2h-1zM0 3h7v1h-7zM9 2h1v1h-1zM10 3h1v2h-1zM1 5h9v1h-9zM0 7h6v1h-6zM6 8h1v1h-1zM4 9h2v1h-2z"/>
+      </svg>
+      <svg class="motion-toggle__still" viewBox="0 0 11 11" aria-hidden="true">
+        <path d="M0 3h7v1h-7zM1 5h10v1h-10zM0 7h6v1h-6z"/>
+      </svg>
+    </button>
+  </div>
+  
+    <nav class="navigation-menu">
+  <ul class="navigation-menu__inner menu--desktop">
+    
+      
+        
+          <li><a href="/thoughts" >thoughts</a></li>
+        
+      
+        
+          <li><a href="/interests" >interests</a></li>
+        
+      
+        
+          <li><a href="/research" >research</a></li>
+        
+      
+        
+          <li><a href="/education" >education</a></li>
+        
+      
+        
+          <li><a href="/ventures" >ventures</a></li>
+        
+      
+        
+          <li><a href="/quotebook" >quotebook</a></li>
+        
+      
+        
+          <li><a href="/contactme" >contact me</a></li>
+        
+      
+      
+    
+  </ul>
+</nav>
+
+  
+</header>
+
+
+  <div class="content">
+    
+<article class="post" data-flight>
+  <h1 class="post-title">
+    <a href="//localhost:1313/thoughts/robotintelligence/">my robotics intelligence thesis (refined)</a>
+  </h1>
+  <div class="post-meta"><time class="post-date">2026-12-31</time><span class="post-author">Karthik Singaravadivelan</span></div>
+
+  
+  
+
+
+  
+
+  <div class="post-content"><div>
+        <p>This blog post was rewritten comprehensively three times over the past month because life has simply been changing so much. TL;DR - for the past semester, I&rsquo;ve pivoted into the physical AI space due to my increasing lack of faith in the sole study of my cognitive science pursuits. I&rsquo;ll provide some brief context for my transition (though I expect a more comprehensive blog post to detail my now paradoxical response to AI). Also, if you&rsquo;ve been here before, you may notice that I&rsquo;ve changed up the website look a little bit :)</p>
+<p>The pivot came from two places. The first was a pining for my robotics background, which I&rsquo;ve written about <a href="/thoughts/proofoflife/">before</a>. The second was excitement about the fact that I had a hot take against the frontier, which was that VLAs (vision-language-action models, which go straight from camera images and an instruction to robot motion) sucked. My logic was that they incorrectly accounted for the two types of intelligence that robots need to have. Of course, the physical AI space has seen a lot of growth in just the past two months, so I felt this post was necessary, both as a mental exercise to analyze my thoughts and as a way to direct my effort wisely to next steps.</p>
+<p>Does this mean I&rsquo;m giving up on cognitive science? No, but my life will look quite different for the foreseeable future as I dive into more of robotics. I&rsquo;ll always be grateful to my (limited) cognitive science forays for the biases and philosophies they&rsquo;ve given me, and I&rsquo;m excited to merge them with my career now and in the future.</p>
+<p>I should also mention that exactly a year ago, I <a href="/thoughts/aibubble/">predicted</a> that the intellectual bubble around scaling AI was sure to pop in 2026. Suffice it to say, it did not (though I did call the exploration in smart robotics!). I&rsquo;ll reflect on that properly in the longer post, so for now, let&rsquo;s talk about robots.</p>
+<p>This post is heavily inspired by <a href="https://itcanthink.substack.com/p/is-robot-learning-over?r=3uj5js">this one</a> from Chris Paxton, which I found INCREDIBLY well written, providing a great documentation of most major robotics events from the past couple months and a cleanly written summary of where the future and gaps in the physical AI space are.</p>
+<blockquote>
+<p>It is comparatively easy to make computers exhibit adult level performance on intelligence tests or playing checkers, and difficult or impossible to give them the skills of a one-year-old when it comes to perception and mobility. <em>- Hans Moravec, Austrian-born Canadian roboticist</em></p></blockquote>
+<h1 id="the-robot-use-agent-moment">the robot-use-agent moment<a href="#the-robot-use-agent-moment" class="hanchor" ariaLabel="Anchor">#</a> </h1>
+<p>A <em>robot-use agent</em> (RUA) is a general-purpose LLM that controls a robot the way it would use any other tool: it looks through the cameras, decides on a move, and checks what happened (<a href="https://web.mit.edu/phillipi/www/writing/robot-use-agents.html">Phillip Isola&rsquo;s essay</a> is a great introduction). To me, the RUA moment was when GPT-6 Astra one-shotted (okay, <a href="https://www.understandingrobots.org/p/openais-astra-model-is-shockingly">five-shotted</a>) <a href="https://x.com/cdngdev/status/2097339677128982873">a painting</a> with a robotic arm and the entirety of the world exploded for a solid two days. From then, there have been countless post-trained Qwens, Gemmas, and more entering the scene, and most of the popular robotics benchmarks today are saturated in accuracy (the ones that aren&rsquo;t are much more interesting, and I&rsquo;ll get to them below).</p>
+<p>Fundamentally, RUAs make a lot of sense because LLMs have compressed a lot of general world knowledge into their weights, and show wonderful interpolation capabilities with respect to their data distribution. The primary claim against RUAs is that they are slow: in <a href="https://arxiv.org/abs/2609.38537">one study</a>, a 30-second locomotion run took Astra 250 calls at about 40 seconds each, with the physics paused while it was thinking. The real world, unfortunately, does not pause for us.</p>
+<h1 id="moving-beyond-the-monolithic-model">moving beyond the monolithic model<a href="#moving-beyond-the-monolithic-model" class="hanchor" ariaLabel="Anchor">#</a> </h1>
+<p>While RUAs shook up the scene, monolithic model players weren&rsquo;t done. With Physical Intelligence&rsquo;s newest release of <a href="https://www.pi.website/blog/pi1">π1</a>, as well as Dream Labs&rsquo; explosive release of <a href="https://dreamlabs.ai/research/dream-1/">Dream-1</a> with their modified World-Action-Model (WAM), it&rsquo;s clear that we&rsquo;ve moved far beyond the traditional VLA / WAM setup. Most monolithic setups are much more than a pretrained scene representation encoder bolted to a flow-matching action head - there are a couple main discoveries I really want to highlight:</p>
+<ul>
+<li><strong>The Importance of Grounding:</strong> by grounding, I mean training with physical embodiment data as the learning target, rather than attaching actions to a model that only ever learned from images and text. π1 learns vision and actions jointly, with a vision encoder that Physical Intelligence <a href="https://www.alphaxiv.org/abs/2612.action-native-robot-reasoning-control">trained from scratch in-house</a>, so what it sees is shaped by what it has to do.</li>
+<li><strong>Intrinsic Optimality Conditioning:</strong> as unveiled in <a href="https://arxiv.org/abs/2511.14759">π*0.6</a>, Physical Intelligence has recently focused on training with good <em>and</em> bad actions, each labeled by whether it did better than expected, and then asking the model for the good ones when it&rsquo;s deployed.</li>
+<li><strong>Extensive QC for Data:</strong> Physical Intelligence took great care with their data for π1 (they pretrain so much of it from the ground up that they probably have a pretty extensive pipeline), and I&rsquo;m sure that&rsquo;s one of the biggest reasons they were able to bootstrap such high fidelity.</li>
+</ul>
+<p>Even with all three of these, my hot take on VLAs remains strong. I just think that they&rsquo;re differently scoped: a VLA is a really good piece of a robot&rsquo;s intelligence rather than all of it, which I&rsquo;ll get to below.</p>
+<h1 id="what-do-we-actually-want-from-a-robot">what do we actually want from a robot?<a href="#what-do-we-actually-want-from-a-robot" class="hanchor" ariaLabel="Anchor">#</a> </h1>
+<p>With all of this progress, I think it&rsquo;s easy to assume that the goal is one giant brain that can run any robot on any task. I&rsquo;d like to propose something a little different: in most deployments, you don&rsquo;t need a lot of what many people call &ldquo;intelligence&rdquo; at all.</p>
+<p>As of 2022, about <a href="https://www.wipo.int/en/web/global-innovation-index/w/blogs/2024/robotics-industry">77% of the world&rsquo;s installed industrial robots</a> were used for just three things: handling, welding, and assembly. According to <a href="https://epoch.ai/publications/where-autonomy-works-evaluating-robot-capabilities-in-2026">Epoch AI</a>, the large majority of deployed industrial robots follow scripted or teleoperated routines, and they are extremely useful anyway! Generally, the point of robotics is rarely to be unified and general. Most robots are hardware-specialized, and so in most cases, they are also software-specialized: a welding arm has no reason to know how to fold a shirt.</p>
+<p>This is also how I feel about humanoids. I believe they are a necessary &ldquo;transition robot&rdquo;, in that they&rsquo;re easily integratable into our current society owing largely to their form factor, but they are NOT the end solution for most of the things we&rsquo;d want a robot to do.</p>
+<p>I don&rsquo;t think this makes general models any less important, but I do think it changes what they&rsquo;re for: general intelligence matters because it is what creates the specialized software. The goal then becomes not just about creating software fast, but making sure it can effectively do the task.</p>
+<h2 id="the-99-case">the 99% case<a href="#the-99-case" class="hanchor" ariaLabel="Anchor">#</a> </h2>
+<p>What does &ldquo;effectively&rdquo; mean? I&rsquo;d argue it means <em>fast</em> and <em>reliable</em>, and reliability is much harsher than it sounds. If a robot gets each step right 99% of the time, a job with twenty steps only comes out right about 82% of the time. Dyna&rsquo;s napkin-folding robot, which I think is one of the most impressive results in the field, folded over <a href="https://www.dyna.co/research/dyna-1">850 napkins in 24 hours at a 99.4% success rate</a>, and that is still about five bad napkins a day. Nobody minds a bad napkin, but I&rsquo;d feel very differently about five bad car doors.</p>
+<p>A demo asks whether a robot <em>can</em> do something, while a deployment asks whether it will do it again, at the same speed, ten thousand times in a row. It is this second question that I&rsquo;m the most interested in.</p>
+<h1 id="the-challenges-of-robot-intelligence">the challenges of robot intelligence<a href="#the-challenges-of-robot-intelligence" class="hanchor" ariaLabel="Anchor">#</a> </h1>
+<p>This leaves the cases that can&rsquo;t be scripted: the part that arrives crooked, or the kitchen that nobody has ever seen before. For these, we do need intelligence, but robotic intelligence is NOT just generalized problem-solving! The way I like to think about it is in two parts:</p>
+<ul>
+<li><strong>Generalized problem-solving</strong> tells you the general scope of what needs to be done to solve a given problem.</li>
+<li><strong>Embodied reasoning</strong> tells you the process by which you can derive efficient execution to solving that problem, depending on your sensor data as inputs.</li>
+</ul>
+<p>My favorite evidence for this split is <a href="https://arxiv.org/abs/2610.35817">ZAP</a>, where a Qwen model with no robot training came up with the right plan in 95% of scenes, but only 36% of its motions were correct. Cognitive science has known about a similar split in humans for a long time: the patient H.M., who could not form new conscious memories, picked up a mirror-drawing skill and kept it across three days, with <a href="https://doi.org/10.1016/j.neuron.2008.12.023">no recollection of ever having done it</a>. We&rsquo;re so good at the embodied part that we rarely notice ourselves doing it, let alone write it down for an LLM to read.</p>
+<h2 id="an-audit-of-whats-left">an audit of what&rsquo;s left<a href="#an-audit-of-whats-left" class="hanchor" ariaLabel="Anchor">#</a> </h2>
+<p>If this split is real, it should show up in which benchmarks are still unsolved, so I went and checked. Here are the best published scores I could find as of today:</p>
+<table>
+  <thead>
+      <tr>
+          <th>benchmark</th>
+          <th>what it tests</th>
+          <th>best score</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>LIBERO, SimplerEnv, RoboTwin 2.0</td>
+          <td>short tabletop tasks in simulation</td>
+          <td><a href="https://arxiv.org/abs/2611.37509">saturated</a></td>
+      </tr>
+      <tr>
+          <td>RoboLab-120</td>
+          <td>varied tabletop tasks in simulation</td>
+          <td><a href="https://arxiv.org/abs/2611.09892">85.6%</a></td>
+      </tr>
+      <tr>
+          <td>RoboDojo</td>
+          <td>42 two-armed tasks in simulation</td>
+          <td><a href="https://arxiv.org/abs/2611.01112">64 out of 100</a></td>
+      </tr>
+      <tr>
+          <td>BEHAVIOR Challenge</td>
+          <td>100 long household tasks in simulation</td>
+          <td><a href="https://robot-learning-collective.github.io/behavior-1k-2026/">48.2%</a>, up from <a href="https://behavior.stanford.edu/challenge/archive/2025/leaderboard.html">12.4%</a> for last year&rsquo;s winner</td>
+      </tr>
+      <tr>
+          <td>LLM4Robot-Bench</td>
+          <td>the same tasks in simulation and on real arms, by contact difficulty</td>
+          <td><a href="https://arxiv.org/abs/2610.34527">80.0%, then 47.6%, then 0%</a> on the real arms</td>
+      </tr>
+      <tr>
+          <td>Six Easy Tasks</td>
+          <td>everyday tasks on real arms, like capping a bottle</td>
+          <td><a href="https://x.com/robocurve/status/2131789585038676179">1.7%</a></td>
+      </tr>
+  </tbody>
+</table>
+<p>What&rsquo;s left doesn&rsquo;t split cleanly into simulation and the real world. Apple&rsquo;s <a href="https://arxiv.org/abs/2611.09892">AMP1</a>, the same system that leads the RoboLab row, succeeded on 104 of 108 trials with real robots. What I find much more telling is LLM4Robot-Bench, which holds the model and the robot fixed and only makes the <em>contact</em> harder. Astra goes from 80% when it just has to line things up, to 47.6% when it has to regulate force, to zero when it has to do both while changing its grip, and the simulated version drops off in a similar way (it&rsquo;s only three tries per task, so I&rsquo;d trust the trend more than the exact numbers). <a href="https://arxiv.org/abs/2610.24512">ContactBench</a> similarly finds that vision-only policies struggle to sense and respond to contact, and that adding touch sensors didn&rsquo;t meaningfully help yet.</p>
+<p>Thus, I&rsquo;d group most of what&rsquo;s left into one cluster: tasks where knowing the plan isn&rsquo;t enough, because the right action depends on what you feel in the moment. It isn&rsquo;t the only cluster (long tasks and <a href="https://arxiv.org/abs/2611.37509">open-ended tasks in randomized scenes</a> are still hard too), but it&rsquo;s the one I find the most interesting, because it is exactly the embodied half.</p>
+<p>I&rsquo;d like to call attention to one benchmark in there that&rsquo;s piqued my interest for a while: Robocurve recently released the <a href="https://robocurve.org/blog/six-easy-tasks/">&ldquo;Six Easy Tasks&rdquo;</a> benchmark, where a person teleoperating the same arms scores 100%. The hardware is already good enough, which means that what&rsquo;s left is ours to figure out! I&rsquo;ve also been running robots for some independent work on a set of physical tasks, and they fail miserably, in part because of the physical dexterity and unique stimuli of the physical world. Finally, there&rsquo;s <a href="https://x.com/olivercameron/status/2137609618696384737">this X post</a> from Oliver Cameron. I&rsquo;m not going to spoil it, but suffice it to say, there&rsquo;s a LONG way to go.</p>
+<h1 id="a-systemic-pursuit-of-robot-intelligence">a systemic pursuit of robot intelligence<a href="#a-systemic-pursuit-of-robot-intelligence" class="hanchor" ariaLabel="Anchor">#</a> </h1>
+<p>RUAs and VLAs have always been strong monolithic models, but the benefit of a <em>system</em> is that each part only has to do what it&rsquo;s good at. Many have discussed the idea of a &ldquo;System-1 / System-2&rdquo; setup, and <a href="https://arxiv.org/abs/2611.18359">some</a> have added a System 0 underneath. Here&rsquo;s how I define the three:</p>
+<ul>
+<li><strong>System 2</strong> is a large frontier model that is slow and deliberate. It handles problems nobody has seen before, judges whether things actually worked, and notices when the same reasoning keeps repeating, so that it can be turned into a skill.</li>
+<li><strong>System 1</strong> is a smaller, faster model that runs alongside the robot. It handles whatever no skill covers yet, mostly by chaining together the skills that already exist.</li>
+<li><strong>System 0</strong> is everything that runs without anyone thinking about it: the models and code in charge of one part each, like finding an object, estimating depth, or closing a gripper until the contact feels right.</li>
+</ul>
+<p>Generalized problem-solving lives at the top of this stack, and frontier labs are improving it for us every few months. Embodied reasoning has to end up at the bottom, because contact happens much faster than a large model can think. This is why I believe that the moat is in creating effective System 0s. Knowing what to do is getting cheap, and moving an arm has been cheap for a while; the hard part is finding out <em>how</em>, for this robot, this object, and this goal, and then keeping it.</p>
+<p>One recent approach that arose from this line of thinking is <a href="https://arxiv.org/abs/2607.08448">Harness VLA</a>, which gives an agent a frozen VLA as one of its tools, to be called when contact gets tricky and retried when it fails. I like this a lot, because it means that VLAs don&rsquo;t have to account for both types of intelligence anymore: they get to be a really good System 0.</p>
+<p>I converged on this thesis with my team at a hackathon, <a href="https://devpost.com/software/robot-as-a-verifier">MakeCU</a>, where we iterated on a robotic harness leveraging a frontier model as System 2 and a smaller frontier model as System 1. I became convinced that it was valuable because of how sustainable the interaction was, and because of how sharply it converged (albeit on a fixed scene) in less than 24 hours. A large model is the right tool for discovering how to do something, but it&rsquo;s the wrong tool for doing it every single time.</p>
+<h1 id="creating-better-tools-and-a-new-paradigm">creating better tools and a new paradigm<a href="#creating-better-tools-and-a-new-paradigm" class="hanchor" ariaLabel="Anchor">#</a> </h1>
+<p>Now, if we assume that physical AI will follow a trend that mimics general intelligence as forecasted by LLM capabilities (not unreasonable considering the current trend physical AI is on and the added precondition that LLMs exist to help accelerate development), then the largest moat (if any) remains giving frontier intelligence solutions the right tools to accomplish these tasks. Many call these tools <em>skills</em>, and they are the System 0s I described above. There are two ways of making them that I&rsquo;m the most excited about.</p>
+<h2 id="code">code<a href="#code" class="hanchor" ariaLabel="Anchor">#</a> </h2>
+<p>One of my initial theses (which has recently been coined by Jiayi Weng, or @Trinkle, more formally as <a href="https://trinkle23897.github.io/beating-neural-nets/">Heuristic Learning</a>) is the notion of LLMs steering the compilation of code to do large-scale tasks rather than neural networks, citing code to be a more effective basis for physical AI owing to determinism, heightened (LLM-aware) interpretability, and compute-sustainability. Indeed, the notion of LLMs creating code appears to be an extension of the systemic intelligence thesis, and I think one of the most important parts of it is that you only have to reason once. Weng writes that &ldquo;a reflex might just be a cache for intelligence,&rdquo; and I love this framing, because it means that a general model can think hard about a task and leave behind something small, fast, and specialized, which is exactly what the 99% case is asking for!</p>
+<h2 id="simulation">simulation<a href="#simulation" class="hanchor" ariaLabel="Anchor">#</a> </h2>
+<p>The tool I&rsquo;m MOST excited about is simulation. Every try on a real robot costs real time, needs someone to reset the scene, and occasionally breaks something, whereas a simulator can run thousands of tries at once, overnight, with nobody watching. A strategy for opening a jar can be shared between robots, but how hard to squeeze has to be learned by each one through practice, and simulation is how we get enough practice.</p>
+<p>The early results here are kind of insane. The same ZAP model that got 36% of its motions right went on to match Astra on real-world tasks after training in simulation, while running 3x faster and 17x cheaper. It&rsquo;s also worth noting that in this excellent paper called <a href="https://arxiv.org/abs/2612.12095">&ldquo;Rehearse, Then Act&rdquo;</a>, researchers discuss the value of giving RUAs the tool of a simulator with which to create lighter copies of the scene, so that a robot can play its plan forward before it ever moves, much like how we picture a movement before we make it.</p>
+<p>Simulation also gives us <em>self-play</em>, which I see as one additional mechanism for creating robust, high-performing robot algorithms. In 2017, <a href="https://doi.org/10.1038/nature24270">AlphaGo Zero</a> surpassed every previous version of itself without seeing a single human game, purely by playing against itself. Imagine a robot that spends the night inventing harder and harder versions of its own job, and shows up the next morning better at it! Contact and friction are still hard to simulate well, so reality has to teach the simulator before the simulator can teach the robot, but <a href="https://arxiv.org/abs/2612.26114">Narcissus</a> can already build these digital copies from ordinary robot video.</p>
+<p>I leave this section intentionally vague for now, as my friends and I are working on some theoretically exciting stuff for which we need more evidence, but my general claim is that I&rsquo;m excited to see all of the solutions I&rsquo;ve discussed above marrying into each other to result in something truly awesome. We have a decent way to go, and the speed at which we reach there will come down to how fast we can adapt to the curve.</p>
+<h1 id="qed">q.e.d.<a href="#qed" class="hanchor" ariaLabel="Anchor">#</a> </h1>
+<p>If there&rsquo;s one thing I&rsquo;m excited about in particular, it&rsquo;s the robot that needs to think less every day. I want to see general models that work out a new task once, simulators where they can practice the parts that can only be learned by doing, and a growing library of System 0s that keeps everything they learned, so that the robot in front of you can simply do its job, quickly, every single time. I think that embodied intelligence gets solved one effective System 0 at a time. I&rsquo;ll probably be posting more results on my main socials, and I am incredibly excited to understand the dynamics of this field as it grows.</p>
+<p>Both regrettably and optimistically, I fear I have become more <a href="http://www.incompleteideas.net/IncIdeas/BitterLesson.html">bitter-lesson</a>-pilled than ever: regrettably, because I&rsquo;ve always felt like there had to have been a more elegant solution for intelligence, and optimistically, because the problems are getting solved whether or not the solution is the one I would have picked.</p>
+<p>A friend recently told me that to regain purpose in this constantly changing world, we must be attached to the fact that the problems are getting solved and less so to the process by which the problems get solved (and our personal hand in these processes). I cling to this philosophy while learning to rebuild my identity outside of the work that I do, but regardless, I think 2027 will be a very exciting year for all of humanity. I look forward to meeting new people, growing within and outside of my career, and continuing to grow closer to the secrets of the universe. Happy New Year to everyone reading this, and if you ever want to talk, know that I&rsquo;m always open to it!</p>
+<p>Cheers to the community we build in the face of the unknown.</p>
+<p><em>- Karthik</em></p>
+
+      </div></div>
+
+  
+
+  
+    
+
+  
+</article>
+
+  </div>
+
+  
+    <footer class="footer">
+  <div class="footer__inner">
+    
+      <div class="copyright">
+        <span>© 2026 Powered by <a href="https://gohugo.io">Hugo</a></span>
+    
+      <span>:: <a href="https://github.com/panr/hugo-theme-terminal" target="_blank">Theme</a> made by <a href="https://github.com/panr" target="_blank">panr</a></span>
+      </div>
+  </div>
+</footer>
+
+
+
+
+
+
+<script type="text/javascript" src="/bundle.min.js"></script>
+
+
+
+
+
+  
+</div>
+
+
+</body>
+</html>
