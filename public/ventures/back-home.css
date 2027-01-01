@@ -21,7 +21,7 @@
   display: flex;
   align-items: center;
   background: #f0e4c3;
-  border-bottom: 1px solid rgba(162, 104, 174, 0.45);
+  border-bottom: 1px solid rgba(117, 64, 138, 0.45);
 }
 
 .kw-back {
@@ -30,13 +30,13 @@
   gap: 8px;
   height: 24px;
   padding: 0 10px;
-  background: #a268ae;
+  background: #75408a;
   color: #f0e4c3;
   font: 600 13px/1 "Fira Code", ui-monospace, Menlo, Consolas, monospace;
   letter-spacing: 0;
   text-decoration: none;
   white-space: nowrap;
 }
-.kw-back:hover { background: #93569f; }
+.kw-back:hover { background: #643575; }
 .kw-back:focus-visible { outline: 2px solid #1a170f; outline-offset: 2px; }
 .kw-back svg { width: 15px; height: 15px; flex: none; }

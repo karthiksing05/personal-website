@@ -4,7 +4,7 @@
 :root {
   --background: #f0e4c3;   /* papyrus bg */
   --foreground: #1a170f;   /* dark text */
-  --accent: #a268ae;       /* soft lavender, dark enough for papyrus and light enough for dark */
+  --accent: #75408a;       /* soft plum, 5.8:1 on papyrus so links read clearly */
   --radius: 0;
   --font-size: 1rem;
   --line-height: 1.54em;
@@ -14,6 +14,7 @@
 :root[data-theme="dark"] {
   --background: #1a170f;  /* dark bg */
   --foreground: #eceae5;  /* light text */
+  --accent: #a268ae;      /* lighter lavender, for the dark background */
 }
 
 .theme-toggle {

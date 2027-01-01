@@ -6,8 +6,15 @@
     <description>Recent content in Thoughts on Karthik&#39;s World</description>
     <generator>Hugo</generator>
     <language>en</language>
-    <lastBuildDate>Fri, 27 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="//localhost:1313/thoughts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>my robotics intelligence thesis (refined)</title>
+      <link>//localhost:1313/thoughts/robotintelligence/</link>
+      <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>//localhost:1313/thoughts/robotintelligence/</guid>
+      <description>&lt;p&gt;This blog post was rewritten comprehensively three times over the past month because life has simply been changing so much. TL;DR - for the past semester, I&amp;rsquo;ve pivoted into the physical AI space due to my increasing lack of faith in the sole study of my cognitive science pursuits. I&amp;rsquo;ll provide some brief context for my transition (though I expect a more comprehensive blog post to detail my now paradoxical response to AI). Also, if you&amp;rsquo;ve been here before, you may notice that I&amp;rsquo;ve changed up the website look a little bit :)&lt;/p&gt;</description>
+    </item>
     <item>
       <title>the world is not just a stage</title>
       <link>//localhost:1313/thoughts/performativeness/</link>
