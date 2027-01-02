@@ -996,7 +996,8 @@
   }
 
   /* ================= photos ================= */
-  // Each photo starts as a 10-pixel-wide version of itself and sharpens in steps. The small
+  // Each photo starts as a 10-pixel-wide version of itself and sharpens in steps, again each
+  // time it is scrolled back into view. The small
   // versions are painted as the image's own background, so nothing on the page changes size.
   function pixelate(img) {
     var STEPS = [10, 18, 32, 56, 100];
@@ -1009,16 +1010,30 @@
         c.getContext("2d").drawImage(small, 0, 0, c.width, c.height);
         return "url(" + c.toDataURL() + ")";
       });
-      var clear = function () { img.classList.remove("is-pixels"); img.style.backgroundImage = ""; };
-      img.style.backgroundImage = frames[0];
-      img.classList.add("is-pixels");
+      var timers = [], hidden = false;
+      var clear = function () {
+        timers.forEach(clearTimeout); timers = []; hidden = false;
+        img.classList.remove("is-pixels"); img.style.backgroundImage = "";
+      };
+      var hide = function () {
+        clear(); hidden = true;
+        img.style.backgroundImage = frames[0];
+        img.classList.add("is-pixels");
+      };
+      var reveal = function () {
+        if (still()) return clear();
+        hidden = false;
+        timers = frames.map(function (f, i) { return setTimeout(function () { img.style.backgroundImage = f; }, 160 + i * 110); });
+        timers.push(setTimeout(clear, 160 + frames.length * 110));
+      };
+      hide();
       window.addEventListener("beforeprint", clear);
+      // sharpens once a fifth of it shows; goes back to big pixels only when fully off screen
       var io = new IntersectionObserver(function (e) {
-        if (!e[e.length - 1].isIntersecting) return;
-        io.disconnect();
-        frames.forEach(function (f, i) { setTimeout(function () { img.style.backgroundImage = f; }, 160 + i * 110); });
-        setTimeout(clear, 160 + frames.length * 110);
-      }, { threshold: 0.2 });
+        var last = e[e.length - 1];
+        if (!last.isIntersecting) { if (!still()) hide(); }
+        else if (hidden && last.intersectionRatio >= 0.2) reveal();
+      }, { threshold: [0, 0.2] });
       io.observe(img);
     }).catch(function () {});
   }
